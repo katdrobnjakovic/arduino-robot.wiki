@@ -102,5 +102,6 @@ The basic command string is as follows:
 <tr><td>Read Distance</td><td>p</td><td>NONE</td><td>Java to robot</td></tr>
 <tr><td>Read Temperature</td><td>t</td><td>?????</td><td>Java to robot</td></tr>
 <tr><td>Done command string</td><td>d</td><td>Depends on originating command</td><td>robot to Java</td></tr>
+<tr><td>Done command string with result</td><td>w</td><td>Command is done and there is a result value in the message</td><td>robot to Java</td></tr>
 <tr><td>Error command string</td><td>e</td><td>Message String</td><td>robot to Java</td></tr>
 </table>
